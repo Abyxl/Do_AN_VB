@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_khachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_khachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_khachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_khachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|e:\\file do an\\do_an_vb\\do_an_vb\\do_an_vb\\f_khachhang.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FA412424-C3CF-CF36-0A6F-03580F52AE9D}|DO_AN_VB\\DO_AN_VB.vbproj|solutionrelative:do_an_vb\\f_khachhang.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "F_Dangnhap.vb [Design]",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangnhap.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Dangnhap.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangnhap.vb [Design]",
+              "RelativeToolTip": "DO_AN_VB\\F_Dangnhap.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-23T16:35:01.808Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "F_Khachhang.vb [Design]",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Khachhang.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Khachhang.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Khachhang.vb [Design]",
+              "RelativeToolTip": "DO_AN_VB\\F_Khachhang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-30T13:19:14.688Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "F_Dangky.vb [Design]",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangky.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Dangky.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangky.vb [Design]",
+              "RelativeToolTip": "DO_AN_VB\\F_Dangky.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-23T16:39:54.735Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "F_Dangnhap.vb",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangnhap.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Dangnhap.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangnhap.vb",
+              "RelativeToolTip": "DO_AN_VB\\F_Dangnhap.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-30T13:33:24.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "F_Khachhang.vb",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Khachhang.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Khachhang.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Khachhang.vb",
+              "RelativeToolTip": "DO_AN_VB\\F_Khachhang.vb",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAALgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-30T13:27:59.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "F_Dangky.vb",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangky.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Dangky.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Dangky.vb",
+              "RelativeToolTip": "DO_AN_VB\\F_Dangky.vb",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-30T13:48:42.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "F_Khachhang.Designer.vb",
+              "DocumentMoniker": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Khachhang.Designer.vb",
+              "RelativeDocumentMoniker": "DO_AN_VB\\F_Khachhang.Designer.vb",
+              "ToolTip": "E:\\File do an\\Do_an_VB\\DO_AN_VB\\DO_AN_VB\\F_Khachhang.Designer.vb",
+              "RelativeToolTip": "DO_AN_VB\\F_Khachhang.Designer.vb",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAowAQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-30T13:46:20.713Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
